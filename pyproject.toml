@@ -13,7 +13,7 @@ authors = [
   { name = "Aleksei Ulianov / Sprut_AI" }
 ]
 dependencies = [
-  "PyYAML>=6.0",
+  "PyYAML>=6.0.5",
   "yt-dlp>=2024.8.6"
 ]
 keywords = ["youtube", "research", "public-source-intelligence", "content-strategy", "automation"]
